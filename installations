@@ -1,0 +1,10 @@
+create app
+npx create-react-app e-shop
+cd e-shop
+
+create essential libraries
+npm install react-router-dom axios react-icons
+npm install tailwindcss @headlessui/react @heroicons/react
+
+tailwind
+npx tailwindcss init
